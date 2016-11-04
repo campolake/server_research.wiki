@@ -1,5 +1,5 @@
 #### 1、create pom.xml
-       <?xml version="1.0" encoding="UTF-8"?>
+    <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
@@ -9,6 +9,7 @@
     <artifactId>Tomcat7.0</artifactId>
     <name>Tomcat7.0 src</name>
     <version>7.0</version>
+
     <build>
         <finalName>Tomcat7.0</finalName>
         <sourceDirectory>java</sourceDirectory>
@@ -30,6 +31,7 @@
             </plugin>
         </plugins>
     </build>
+
     <dependencies>
         <dependency>
             <groupId>ant</groupId>
@@ -57,6 +59,7 @@
             <artifactId>javax.xml.rpc-api</artifactId>
             <version>1.1.1</version>
         </dependency>
+
         <dependency>
             <groupId>org.eclipse.jdt.core.compiler</groupId>
             <artifactId>ecj</artifactId>
