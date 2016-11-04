@@ -70,8 +70,8 @@
 
 #### 2、Add new Configuration
 Click Run>Edit Configurations->Add new Configuration->Application
-main class:org.apache.catalina.startup.Bootstrap
-Vm options:-Dcatalina.home="/source/apache-tomcat-7.0.72-src/lunch"
+-main class:org.apache.catalina.startup.Bootstrap
+-Vm options:-Dcatalina.home="/source/apache-tomcat-7.0.72-src/lunch"
 
 In the apache-tomcat-7.0.72-src directory,mkdir lunch,add copy conf,logs,webapp,work 4 directory from a publish tomcat6 package
 
