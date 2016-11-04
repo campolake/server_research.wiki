@@ -1,4 +1,4 @@
-#create pom.xml
+#### 1、create pom.xml
     <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -67,3 +67,12 @@
         </dependency>
     </dependencies>
 </project>
+
+#### 2、Add new Configuration
+Click Run>Edit Configurations->Add new Configuration->Application
+main class:org.apache.catalina.startup.Bootstrap
+Vm options:-Dcatalina.home="/source/apache-tomcat-7.0.72-src/lunch"
+
+In the apache-tomcat-7.0.72-src directory,mkdir lunch,add copy conf,logs,webapp,work 4 directory from a publish tomcat6 package
+
+Then you can debug .
